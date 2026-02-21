@@ -1,24 +1,34 @@
-# README
+# ElasticSearch Product Search (Rails)
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+## 🚀 Project Overview
+This project is a **Product Search system** built with **Ruby on Rails** and **Elasticsearch**.  
+It provides **fast and accurate search results** with support for:
+- Full-text search
+- Fuzzy search (typo handling)
+- Weighted search (priority for product name)
+- Scalable search performance
 
-Things you may want to cover:
+---
 
-* Ruby version
+## 🧱 Tech Stack
+- Ruby on Rails 8
+- Elasticsearch 8
+- PostgreSQL
 
-* System dependencies
+---
 
-* Configuration
+## 🔍 Features
+1. **Search by product name and description**  
+2. **Fuzzy search** – handles typos, e.g., `ipho` → `iPhone`  
+3. **Weighted search** – boosts results matching product name  
+4. **Filter-ready design** – easy to add category or price filters  
+5. **Real-time indexing** – products automatically indexed on create/update/delete
 
-* Database creation
+---
 
-* Database initialization
+## ⚙️ Setup Instructions
 
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+### 1. Clone the repository
+```bash
+git clone https://github.com/Rajkushwah1225/elastic_search_app.git
+cd elastic_search_app
